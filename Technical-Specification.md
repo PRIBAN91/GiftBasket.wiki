@@ -1,11 +1,11 @@
 ### Java
 
-The language in which this API is coded in. It uses very basics of servlet and JSP concepts of J2EE. 
+The language in which this API is coded in. It uses very basics of Servlet and JSP concepts of J2EE. 
 
 
 ### Hibernate
 
-A very lightweight and fast JPA framework used as an ORM.
+A very lightweight and fast JPA framework used as an ORM. Connection pooling like DBCP and caching can easily be implemented.
 
 
 ### Jquery, JavaScript and CSS
